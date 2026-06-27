@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+pandas
+cryptography
+sqlalchemy
+python-dotenv
